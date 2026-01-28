@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AInew Wallet Key Generator Demo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>AInew Wallet – Key Pair Generator</h1>
+    <p>This demo shows how to generate RSA key pairs in the browser using WebCrypto API.</p>
+
+    <label for="username">User Name</label>
+    <input type="text" id="username" placeholder="Enter your username">
+
+    <button id="generateBtn">Generate Keys</button>
+
+    <div id="walletInfo" class="hidden">
+        <h2>Your Wallet Keys</h2>
+
+        <p><strong>Private Key (keep safe):</strong></p>
+        <pre id="privateKey"></pre>
+
+        <p><strong>Public Key:</strong></p>
+        <pre id="publicKey"></pre>
+
+        <button id="copyBtn">Copy Private Key</button>
+    </div>
+</div>
+
+<script src="keygen.js"></script>
+</body>
+</html>
